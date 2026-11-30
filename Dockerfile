@@ -16,7 +16,7 @@ ARG VAULT_VERSION=2.2.2
 # renovate: depName=oras-project/oras
 ARG ORAS_VERSION=1.4.0
 # renovate: depName=sigstore/cosign
-ARG COSIGN_VERSION=3.1.4
+ARG COSIGN_VERSION=3.1.6
 # renovate: depName=google/go-containerregistry
 ARG CRANE_VERSION=0.22.1
 
